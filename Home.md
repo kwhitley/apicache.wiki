@@ -52,7 +52,7 @@ import apicache from 'apicache'
 const app = express()
 
 // only statusCodes 404 and 500 will be rejected
-const cacheOnlySuccesses = apicache.options({ statusCodes: { exclude: [404, 500] }}).middleware
+const cache = apicache.options({ statusCodes: { exclude: [404, 500] }}).middleware
 
 app.get('/someroute', cache('1 week'), (req, res) => {
   res.status(400).json({ cached: true })
