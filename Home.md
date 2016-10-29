@@ -18,6 +18,7 @@ In version [0.3.0](https://github.com/kwhitley/apicache/commit/850a42d6d01fae67b
 
 ```js
 import apicache from 'apicache'
+
 apicache.options({
   statusCodes: {
     include: [],
