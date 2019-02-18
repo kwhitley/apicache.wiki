@@ -11,3 +11,6 @@ import apicache from 'apicache/memory'
 
 ### Requests regarding cache
 - users would like to see more info about cache, e.g. when route was cached, etc
+
+### Stores
+- stores should maintain own index to allow rebuilding (e.g. redis)
