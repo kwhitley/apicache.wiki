@@ -14,3 +14,4 @@ import apicache from 'apicache/memory'
 
 ### Stores
 - stores should maintain own index to allow rebuilding (e.g. redis)
+- stores should be address multi-node concerns (or at least consider)
