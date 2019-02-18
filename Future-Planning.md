@@ -8,3 +8,6 @@ Base Plan/Requirements:
 import apicache from 'apicache/redis'
 import apicache from 'apicache/memory'
 ```
+
+### Requests regarding cache
+- users would like to see more info about cache, e.g. when route was cached, etc
