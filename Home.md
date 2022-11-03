@@ -7,14 +7,14 @@
 
 ---
 
-<a name="console-output">
+<a name="console-output"></a>
 ### How do I see console output for the library?
 Just add apicache to the DEBUG environment variable in Node, and witness the beauty that is the [debug](https://www.npmjs.com/package/debug) library.  This library has virtually no dependencies, but **debug** was worth including!
 ```
 $ export DEBUG=apicache
 ```
 
-<a name="status-codes">
+<a name="status-codes"></a>
 ### How do I prevent error pages (e.g. 404, 500) from being cached?
 In version [0.3.0](https://github.com/kwhitley/apicache/commit/850a42d6d01fae67bb5d19fb4f8e05bb752e66b6), statusCode white and black listing support was added to the options/config under the `statusCodes` attribute.
 
